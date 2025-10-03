@@ -1,0 +1,69 @@
+.section-block
+  padding: 1rem 0
+  min-height: 300px
+
+.section-items-grid
+  display: grid
+  grid-template-columns: minmax(180px, 2fr) 3fr
+  grid-auto-rows: minmax(48px, auto)
+  align-items: flex-start
+  gap: 1rem
+  padding: 0.25rem
+  border-radius: 4px
+  transition: background-color 0.2s ease
+
+.full-width-row
+  grid-column: 1 / -1
+  display: grid
+  grid-template-columns: 6fr
+  gap: 1rem
+  width: 100%
+  order: 1
+
+.empty-state-card
+  min-height: 300px
+  display: flex
+  align-items: center
+
+:deep(.v-tabs)
+  position: sticky
+  top: -15px
+  z-index: 7
+  background: #FFFFFF
+  border-bottom: 1px solid #E9EEF4
+  padding: 8px 16px 0
+
+:deep(.v-tab)
+  padding: 12px 20px
+  border-radius: 8px 8px 0 0
+  background: transparent
+  color: #707376!important
+  font-weight: 500
+  text-transform: none
+  letter-spacing: 0
+  transition: all 0.2s ease
+  border-top: 1px solid $alfa_friendly_background_medium
+  border-left: 1px solid $alfa_friendly_background_medium
+  border-right: 1px solid $alfa_friendly_background_medium
+  margin: 0 2px 0 4px
+
+  &:hover
+    background: rgba(25, 118, 210, 0.08)
+    color: #1976d2
+
+.v-tab--active
+  color: $alfa_friendly_background_hard!important
+
+:deep(.v-card-text)
+  min-height: 400px
+  position: relative
+
+:deep(.v-card-text > div)
+  position: absolute
+  width: 100%
+  top: 0
+  left: 0
+  height: 100%
+
+.v-text-field .v-messages__message
+  color: orange !important

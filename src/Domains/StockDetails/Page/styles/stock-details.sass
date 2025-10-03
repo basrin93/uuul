@@ -1,0 +1,64 @@
+// Основной layout
+.layout-wrapper
+  @include flex(row)
+  min-height: $content-height
+  max-height: $content-height_max
+  border-radius: 16px
+  overflow: hidden
+  background-color: $alfa_friendly_background_ultra_light
+  box-shadow: 0 6px 20px rgba($alfa_friendly_background_hard, 0.05)
+
+// Левая панель
+.tabs-wrapper
+  @include flex-col
+  background-color: $alfa_friendly_white
+  border-right: 1px solid $alfa_friendly_grey
+  min-height: $content-height
+  max-height: $content-height
+  width: $panel-width
+  transition: width 0.2s ease
+  overflow: hidden
+
+  &.collapsed
+    width: $panel-collapsed-width
+
+// Кнопка сворачивания
+.collapse-button-wrapper
+  @include flex(row, flex-end, center)
+  padding: 12px
+  border-bottom: 1px solid $alfa_friendly_grey
+  background-color: $alfa_friendly_background_light
+  height: 48px
+
+  .collapse-btn
+    margin: 0
+    transition: transform 0.2s ease
+
+    &:hover
+      background-color: rgba($alfa_friendly_background_hard, 0.04)
+
+// Правая часть
+.content-area
+  @include flex-col
+  padding: 24px
+  flex: 1
+  background-color: $alfa_friendly_background_light
+  @include thin-scrollbar
+
+.top-panel
+  @include flex(row, space-between, center)
+  background-color: $alfa_friendly_white
+  border-radius: 8px
+  padding: 10px
+  margin-bottom: 24px
+
+.dynamic-content
+  background-color: $alfa_friendly_white
+  border-radius: 12px
+  padding: 24px
+  flex: 1
+  position: relative
+  min-height: calc(100vh - 48px)
+  @include thin-scrollbar
+
+@import 'responsive'

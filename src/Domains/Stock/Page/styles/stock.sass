@@ -1,0 +1,52 @@
+.improved-table
+  .v-data-table
+    border-collapse: collapse
+
+:deep(td)
+  text-wrap: nowrap
+
+.toolbar-container
+  position: relative
+
+th
+  background: $alfa_friendly_background_light
+  font-weight: bold
+  font-size: 14px
+  border-bottom: 2px solid $alfa_friendly_grey
+
+td
+  font-size: 14px
+  border-bottom: 1px solid $alfa_friendly_grey
+  padding: 8px
+  tr:hover
+  background: rgba($alfa_friendly_background_light, 0.5)
+
+td.numeric
+  text-align: right
+
+:deep(th), :deep(td)
+  border: thin solid rgba($alfa_friendly_background_hard, 0.12)
+  cursor: pointer
+
+:deep(.input__search .v-input__slot)
+  width: 400px
+  margin: 0
+  max-height: 36px
+
+.card-title
+  @include flex(row, space-between, center)
+
+button
+  margin-bottom: 14px
+
+:deep(.v-data-table__wrapper)
+  height: calc(93.5vh - #{$header-height} - 269px)
+  @include thin-scrollbar
+
+.action-buttons
+  @include flex(row)
+  gap: 10px
+
+@media (max-width: 1024px)
+  :deep(.v-data-table__wrapper)
+    height: calc(89vh - #{$header-height} - 269px)

@@ -1,0 +1,69 @@
+.leasing-agreements-tab
+  width: 100%
+
+.loading-container
+  display: flex
+  justify-content: center
+  align-items: center
+  min-height: 200px
+
+.no-data
+  display: flex
+  flex-direction: column
+  justify-content: center
+  align-items: center
+  min-height: 160px
+  color: $alfa_friendly_background_medium
+
+.title-container
+  display: flex
+  justify-content: space-between
+  align-items: center
+
+.table-wrapper
+  overflow-x: auto
+  @include thin-scrollbar
+
+.agreements-card
+  background-color: $alfa_friendly_background_ultra_light
+  box-shadow: none
+  border-radius: 8px
+  border: 1px solid rgba(0, 0, 0, 0.05)
+
+:deep(.v-data-table)
+  background-color: transparent
+
+  .v-data-table__wrapper
+    @include thin-scrollbar
+
+  th
+    font-weight: 500
+    background-color: $alfa_friendly_background_light
+    white-space: nowrap
+    padding: 10px 16px
+    font-size: 13px
+    color: rgba(0, 0, 0, 0.7)
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08)
+
+  td
+    padding: 8px 16px
+    font-size: 13px
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05)
+
+  tr:hover
+    background-color: rgba(25, 118, 210, 0.04)
+
+  .v-data-footer
+    border-top: 1px solid $alfa_friendly_background_light
+    justify-content: flex-end
+    padding: 8px 16px
+
+    .v-data-footer__select
+      margin-right: 16px
+
+    .v-data-footer__pagination
+      margin: 0 16px
+
+  .v-data-table-header
+    th
+      user-select: none
